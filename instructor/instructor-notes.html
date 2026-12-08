@@ -605,7 +605,64 @@ repo, the <code>02</code>-<code>05</code> branches contain
 <code>05-add-metadata</code>. So learners on the citation-focused track
 never see stray <code>pixi.toml</code>/<code>pixi.lock</code> files, and
 there’s nothing to explain away.</p>
-<hr></section><section><h2 class="section-heading" id="common-sticking-points">Common Sticking Points<a class="anchor" aria-label="anchor" href="#common-sticking-points"></a>
+<hr></section><section><h2 class="section-heading" id="fallbacks">Fallbacks<a class="anchor" aria-label="anchor" href="#fallbacks"></a>
+</h2>
+<hr class="half-width">
+<p><strong>Prepare a demo repository.</strong> Before the workshop, take
+a second fork through the release step, with a release already archived
+in Zenodo Sandbox. If the Sandbox is slow or a learner falls behind,
+demo the release and metadata episodes from this repository.</p>
+<p><strong>Keep a backup pad.</strong> Open a second collaborative
+document before you start and keep its link handy. Put the two blocks
+below in both, so a lost pad does not cost you a section.</p>
+<div class="section level3">
+<h3 id="paste-ready-add-a-license">Paste-ready: add a license<a class="anchor" aria-label="anchor" href="#paste-ready-add-a-license"></a>
+</h3>
+<pre><code>1. In your fork, click Add file, then Create new file.
+2. Name the file LICENSE (no extension).
+3. Click Choose a license template and select BSD 3-Clause License.
+4. Set the year and copyright holder. At UC: The Regents of the University of California.
+5. Commit to the main branch.</code></pre>
+</div>
+<div class="section level3">
+<h3 id="paste-ready-starter-readme">Paste-ready: starter README<a class="anchor" aria-label="anchor" href="#paste-ready-starter-readme"></a>
+</h3>
+<p>Learners keep their title and DOI badge, replace everything below
+them, then fill in <code>YOUR-USERNAME</code>, <code>YOUR-DOI</code>,
+and <code>YOUR-RECORD-ID</code>.</p>
+<div class="codewrapper sourceCode" id="cb2">
+<h3 class="code-label">MARKDOWN<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode markdown" tabindex="0"><code class="sourceCode markdown"><span id="cb2-1"><a href="#cb2-1" tabindex="-1" aria-label="code-block-2-1"></a><span class="fu">## About</span></span>
+<span id="cb2-2"><a href="#cb2-2" tabindex="-1" aria-label="code-block-2-2"></a>Analysis tools for biodiversity research.</span>
+<span id="cb2-3"><a href="#cb2-3" tabindex="-1" aria-label="code-block-2-3"></a></span>
+<span id="cb2-4"><a href="#cb2-4" tabindex="-1" aria-label="code-block-2-4"></a><span class="fu">## Features</span></span>
+<span id="cb2-5"><a href="#cb2-5" tabindex="-1" aria-label="code-block-2-5"></a><span class="ss">- </span>Citable (DOI)</span>
+<span id="cb2-6"><a href="#cb2-6" tabindex="-1" aria-label="code-block-2-6"></a><span class="ss">- </span>Open source (BSD-3-Clause)</span>
+<span id="cb2-7"><a href="#cb2-7" tabindex="-1" aria-label="code-block-2-7"></a><span class="ss">- </span>Documented</span>
+<span id="cb2-8"><a href="#cb2-8" tabindex="-1" aria-label="code-block-2-8"></a></span>
+<span id="cb2-9"><a href="#cb2-9" tabindex="-1" aria-label="code-block-2-9"></a><span class="fu">## Getting Started</span></span>
+<span id="cb2-10"><a href="#cb2-10" tabindex="-1" aria-label="code-block-2-10"></a><span class="in">```bash</span></span>
+<span id="cb2-11"><a href="#cb2-11" tabindex="-1" aria-label="code-block-2-11"></a><span class="ex">pip</span> install <span class="at">-r</span> requirements.txt</span>
+<span id="cb2-12"><a href="#cb2-12" tabindex="-1" aria-label="code-block-2-12"></a><span class="in">```</span></span>
+<span id="cb2-13"><a href="#cb2-13" tabindex="-1" aria-label="code-block-2-13"></a></span>
+<span id="cb2-14"><a href="#cb2-14" tabindex="-1" aria-label="code-block-2-14"></a><span class="fu">## Usage</span></span>
+<span id="cb2-15"><a href="#cb2-15" tabindex="-1" aria-label="code-block-2-15"></a><span class="in">```bash</span></span>
+<span id="cb2-16"><a href="#cb2-16" tabindex="-1" aria-label="code-block-2-16"></a><span class="ex">python</span> src/analysis.py</span>
+<span id="cb2-17"><a href="#cb2-17" tabindex="-1" aria-label="code-block-2-17"></a><span class="in">```</span></span>
+<span id="cb2-18"><a href="#cb2-18" tabindex="-1" aria-label="code-block-2-18"></a></span>
+<span id="cb2-19"><a href="#cb2-19" tabindex="-1" aria-label="code-block-2-19"></a><span class="fu">## Citation</span></span>
+<span id="cb2-20"><a href="#cb2-20" tabindex="-1" aria-label="code-block-2-20"></a>See <span class="co">[</span><span class="ot">CITATION.cff</span><span class="co">](CITATION.cff)</span>. DOI: <span class="co">[</span><span class="ot">YOUR-DOI</span><span class="co">](https://sandbox.zenodo.org/records/YOUR-RECORD-ID)</span></span>
+<span id="cb2-21"><a href="#cb2-21" tabindex="-1" aria-label="code-block-2-21"></a></span>
+<span id="cb2-22"><a href="#cb2-22" tabindex="-1" aria-label="code-block-2-22"></a><span class="fu">## License</span></span>
+<span id="cb2-23"><a href="#cb2-23" tabindex="-1" aria-label="code-block-2-23"></a>BSD-3-Clause. See <span class="co">[</span><span class="ot">LICENSE</span><span class="co">](LICENSE)</span>.</span>
+<span id="cb2-24"><a href="#cb2-24" tabindex="-1" aria-label="code-block-2-24"></a></span>
+<span id="cb2-25"><a href="#cb2-25" tabindex="-1" aria-label="code-block-2-25"></a><span class="fu">## Contact</span></span>
+<span id="cb2-26"><a href="#cb2-26" tabindex="-1" aria-label="code-block-2-26"></a>Open an issue: https://github.com/YOUR-USERNAME/software-demo/issues</span></code></pre>
+</div>
+<hr>
+</div>
+</section><section><h2 class="section-heading" id="common-sticking-points">Common Sticking Points<a class="anchor" aria-label="anchor" href="#common-sticking-points"></a>
 </h2>
 <hr class="half-width">
 <p><strong>GitHub “Cite this repository” button not appearing</strong>
@@ -1044,7 +1101,7 @@ local service map they can actually use on Monday.</p>
         <p>Materials licensed under <a href="LICENSE.html">CC-BY 4.0</a> by the authors</p>
 
         <p>Template licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/" class="external-link">CC-BY 4.0</a> by <a href="https://carpentries.org/" class="external-link">The Carpentries</a></p>
-        <p>Built with <a href="https://github.com/carpentries/sandpaper/tree/0.21.2" class="external-link">sandpaper (0.21.2)</a>, <a href="https://github.com/carpentries/pegboard/tree/0.8.0" class="external-link">pegboard (0.8.0)</a>, and <a href="https://github.com/UC-OSPO-Network/varnish/tree/41369fbc1d64b5ea9df50a8dfa50a20455dc6260" class="external-link">varnish (1.1.1)</a></p>
+        <p>Built with <a href="https://github.com/carpentries/sandpaper/tree/0.21.3" class="external-link">sandpaper (0.21.3)</a>, <a href="https://github.com/carpentries/pegboard/tree/0.8.0" class="external-link">pegboard (0.8.0)</a>, and <a href="https://github.com/UC-OSPO-Network/varnish/tree/41369fbc1d64b5ea9df50a8dfa50a20455dc6260" class="external-link">varnish (1.1.1)</a></p>
 		</div>
 		</footer>
 </div> <!-- / div.container -->
