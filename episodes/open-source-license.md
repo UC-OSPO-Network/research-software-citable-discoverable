@@ -27,7 +27,7 @@ This workshop is not meant to provide legal advice or replace consulting with an
 
 ## Why licensing matters
 
-Here is the counterintuitive fact this episode turns on: code posted publicly on GitHub with no license is not open. Copyright attaches automatically, so "no license" means "all rights reserved," and anyone who reuses that code is technically infringing. The visible repo is an invitation nobody can legally accept. A license file is one small text file, usually chosen from a short approved list, and it is the difference between "look but don't touch" and actually reusable.
+Here is the counterintuitive fact this episode turns on: code posted publicly on GitHub with no license is not necessarily open. Copyright attaches automatically, so without a license others generally have no clear permission to reuse, change, or redistribute it. The code is visible, but a careful reader cannot tell what they are allowed to do with it. A license file is one small text file, usually chosen from a short approved list, and it is the difference between "look but don't touch" and actually reusable.
 
 Clear licensing tells others what they can and cannot do with your code, which is the minimum needed for open, reproducible research.
 
@@ -35,7 +35,7 @@ Clear licensing tells others what they can and cannot do with your code, which i
 
 ### An unclaimed work with a live author
 
-Every librarian has met this object: the digitized photograph with no rights information, the orphan work nobody can clear. It sits in the collection, findable and useless, because no one can say yes to reuse. An unlicensed repo is the software version of an orphan work, except the author is right there and could fix it in five minutes.
+Every librarian has met this object: the digitized photograph with no rights information, the unclaimed work nobody can clear. It sits in the collection, findable and useless, because no one can say yes to reuse. An unlicensed repo is the software version of an unclaimed work, except the author is right there and could fix it in five minutes.
 
 Or put it in circulation terms: unlicensed public code is a volume you can see in the catalog but that the lending library will not release. Access without permission to use is not access in any way that matters for research.
 
@@ -54,6 +54,10 @@ Or put it in circulation terms: unlicensed public code is a volume you can see i
 At most universities, software created using institutional resources or created as part of research is owned by the institution, not the individual researcher. Before releasing code under an open-source license, check with your **Technology Transfer or Intellectual Property office**. They will verify ownership, funding requirements, and any third-party restrictions.
 
 **If you are at a UC campus:** software is typically owned by *The Regents of the University of California*. The [UC Copyright policy](https://copyright.universityofcalifornia.edu) governs copyright ownership. Prior to release, contact your campus Tech Transfer office to verify ownership, funding requirements, and any third-party restrictions.
+
+**Funder terms:** if a grant or contract paid for the work, confirm any licensing requirements with your Sponsored Projects Office (SPO) and/or Technology Transfer Office (TTO) before you choose a license.
+
+**Patents:** posting code publicly can make it much harder to patent. Before you share, confirm that your team does not want to pursue a patent.
 
 Once the TTO has cleared your code for release, the TTO or the UC OSPO Network can help you choose a license. UC's risk chart, below, shows how UC rates the common ones. *(UC-specific)*
 
@@ -158,7 +162,7 @@ What counts as a derivative work can be ambiguous, and it is a legal question.
 
 ### Version 3 of GPL, AGPL, LGPL 
 
-The UC system does **not recommend version 3.0 of GPL, AGPL, and LGPL** for university-owned software due to patent provisions that may conflict with UC policies. If you need copyleft protection, consult your campus Tech Transfer office about GPL 2.0 or alternatives.
+The UC system does **not recommend version 3.0 of GPL, AGPL, and LGPL** for university-owned software due to patent provisions that may conflict with UC policies and/or existing licensing agreements. If you need copyleft protection, consult your campus Tech Transfer office about GPL 2.0 or alternatives.
 
 ::::::::::::::::::::::::::::::::
 

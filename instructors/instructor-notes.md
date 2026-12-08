@@ -100,6 +100,57 @@ Branches are numbered to match their episode, so they sort in teaching order in 
 
 ---
 
+## Fallbacks
+
+**Prepare a demo repository.** Before the workshop, take a second fork through the release step, with a release already archived in Zenodo Sandbox. If the Sandbox is slow or a learner falls behind, demo the release and metadata episodes from this repository.
+
+**Keep a backup pad.** Open a second collaborative document before you start and keep its link handy. Put the two blocks below in both, so a lost pad does not cost you a section.
+
+### Paste-ready: add a license
+
+```
+1. In your fork, click Add file, then Create new file.
+2. Name the file LICENSE (no extension).
+3. Click Choose a license template and select BSD 3-Clause License.
+4. Set the year and copyright holder. At UC: The Regents of the University of California.
+5. Commit to the main branch.
+```
+
+### Paste-ready: starter README
+
+Learners keep their title and DOI badge, replace everything below them, then fill in `YOUR-USERNAME`, `YOUR-DOI`, and `YOUR-RECORD-ID`.
+
+````markdown
+## About
+Analysis tools for biodiversity research.
+
+## Features
+- Citable (DOI)
+- Open source (BSD-3-Clause)
+- Documented
+
+## Getting Started
+```bash
+pip install -r requirements.txt
+```
+
+## Usage
+```bash
+python src/analysis.py
+```
+
+## Citation
+See [CITATION.cff](CITATION.cff). DOI: [YOUR-DOI](https://sandbox.zenodo.org/records/YOUR-RECORD-ID)
+
+## License
+BSD-3-Clause. See [LICENSE](LICENSE).
+
+## Contact
+Open an issue: https://github.com/YOUR-USERNAME/software-demo/issues
+````
+
+---
+
 ## Common Sticking Points
 
 **GitHub "Cite this repository" button not appearing**
